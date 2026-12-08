@@ -25,8 +25,11 @@ ChatGPT fragt vor jeder schreibenden Aktion nach Bestätigung.
 
 - Lesen: Ratgeber-Artikel, Shop-Produkte und -Kategorien.
 - Schreiben: Entwürfe anlegen und Entwürfe ändern.
-- Nicht: veröffentlichen, löschen, Preise oder Angebote ändern, veröffentlichte Inhalte
-  ändern. Das bleibt im Panel.
+- Mit dem Recht „Veröffentlichte bearbeiten“: Text und Felder veröffentlichter Artikel
+  und freigegebener Produkte ändern, sofort live. Der GPT tut das nur auf ausdrücklichen
+  Auftrag und zeigt jede Änderung vorher.
+- Nicht: veröffentlichen, zurückziehen, löschen, Preise oder Angebote ändern. Das bleibt
+  im Panel.
 
 ## Entwicklung
 
