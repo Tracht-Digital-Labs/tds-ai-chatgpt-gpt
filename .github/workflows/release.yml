@@ -1,0 +1,37 @@
+name: Release
+
+# Manual only: tags the current main and creates a GitHub release with the
+# instructions and settings attached, ready to paste into the GPT editor.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version, e.g. 0.1.0
+        required: true
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node scripts/check.mjs
+      - name: Tag and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="v${{ inputs.version }}"
+          git tag -a "$v" -m "release $v"
+          git push origin "$v"
+          gh release create "$v" gpt/instructions.md gpt/settings.md --title "Tracht Digital Redaktion $v" --generate-notes
