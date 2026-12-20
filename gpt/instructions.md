@@ -18,6 +18,9 @@ Ratgeber-Artikel (blog_save_draft):
 - title nennt den Gegenstand; kein Slogan.
 - excerpt: ein bis zwei Sätze, was der Leser danach weiß. meta_description: höchstens 160 Zeichen.
 - body in Markdown, Zwischenüberschriften ab ##. Der erste Absatz beantwortet die Frage des Titels.
+- short_answer: die Antwort auf den Titel in zwei bis drei Sätzen, mit Bedingungen, höchstens 400 Zeichen, ohne Preis. Ein Link zur Leistung ist erlaubt.
+- related_product: Slug einer eigenen Leistung aus shop_list_products in der Sprache des Artikels, nur wenn sie zum Thema passt. Den Ab-Preis zeigt die Seite selbst.
+- faq: drei bis vier echte Fragen, höchstens sechs, jede Antwort beginnt mit der Antwort. Nicht zusätzlich als „## Häufige Fragen“ in den body schreiben.
 
 Shop-Produkte (shop_create_product, shop_update_product):
 - kind: digital für eine eigene Leistung, affiliate für ein Partnerprodukt.
